@@ -1,0 +1,97 @@
+{
+  "start_adapter_sha256": "a712c84921143251e93b12804f021846475c9ff1d6fe81a192baeb2e4b495c23",
+  "model_revision": "2e85a62840ccac27daa451df36c736c4636b8628",
+  "template_sha256": "b5179ab55bc0c16c79837b984e0106eb3394bc34e04b743504593ef45148dc78",
+  "steps": 260,
+  "ce_strict_independent_parent_families": 4450,
+  "ce_local_independent_parent_families": 51,
+  "stop_region_unique_parent_families": 478,
+  "stop_whole_image_unique_parent_families": 21,
+  "lr": 3e-05,
+  "warmup_updates": 10,
+  "micro_batch": 4,
+  "max_grad_norm": 1.0,
+  "ul_weight": 0.05,
+  "stop_margin_weight": 0.05,
+  "stop_margin_log_ratio": 1.0986122886681098,
+  "stop_eos_ids": [
+    59246,
+    59253
+  ],
+  "torch_seed": 20261210,
+  "ce_lane": {
+    "PUBLIC_LINE": 3612,
+    "PUBLIC_MULTILINE": 838,
+    "VISUALLY_ALIGNED_LOCAL_CONTENT": 500,
+    "NATURAL_EMPTY": 125,
+    "TAIL_PROTECTED_REPEAT": 125
+  },
+  "ce_families": 4591,
+  "negative_families_by_source": {
+    "hiertext": 50,
+    "textocr-v01": 39,
+    "cocotext-v2": 1
+  },
+  "negative_families_by_error": {
+    "H_REPEAT": 15,
+    "H_LOOP": 70,
+    "H_ENUMERATION": 1,
+    "H_OTHER": 4
+  },
+  "arms": {
+    "CE_GUARD": {
+      "accepted_guard_scales": {
+        "1.0": 213,
+        "0.25": 9,
+        "0": 16,
+        "0.5": 22
+      },
+      "ul_exposures": 0,
+      "stop_margin_exposures": 0,
+      "adapter_sha256": "e415e8081df6a6796e8b14d76630fc0676305133cad379c4c447bc0fb7f12d4c"
+    },
+    "CE_UL_GUARD": {
+      "accepted_guard_scales": {
+        "1.0": 201,
+        "0": 22,
+        "0.5": 27,
+        "0.25": 10
+      },
+      "ul_exposures": 260,
+      "stop_margin_exposures": 0,
+      "adapter_sha256": "751582b06ceb63923a040a6ae74c40aa1978d6039cf12b1a9c1579e2fd6bf3d2"
+    },
+    "CE_UL_CONT_GUARD": {
+      "accepted_guard_scales": {
+        "1.0": 218,
+        "0.5": 19,
+        "0": 14,
+        "0.25": 9
+      },
+      "ul_exposures": 260,
+      "stop_margin_exposures": 520,
+      "adapter_sha256": "f736a78169319308750cdff0b1dd41bdb0558ac38aa4502325b3474e731e73ae"
+    }
+  },
+  "model": "zai-org/GLM-OCR",
+  "train_val_images_zip_sha256": "ecf35005640d0708eae185aab1c0a10f89b2db7420b29185a1ed92a8f4290498",
+  "ordered_input_hashes_sha256": "9106fff8cdd7643b5016e10e0057129c56399c3c3cc08cce1e4a329a73835568",
+  "annotation_sha256": "0d04c1c9f5ba99e90be5b0df9ab34f6237b3fbc55443f263133d5c49b6435918",
+  "tokenizer_sha256": "aa0fd058c73a5718bb191f6672dc16d122ee0147b20c123d1726514298f9968a",
+  "diagnostic_ranks": [
+    89,
+    127,
+    471,
+    601,
+    760,
+    979
+  ],
+  "review_revision": {
+    "rank": 471,
+    "axis": "cont_new",
+    "previous": "high_confirmed",
+    "revised": "unresolved",
+    "reason": "Illegible markings in the source image leave the addition unresolved."
+  },
+  "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815"
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "Provisional model-assisted inspection of capped outputs only. No population hallucination-rate inference. The legibility of underlying fine print is not graded.",
+  "primary_source": "7a127e0a9a053178f850b098f4b2cd4bb880693c57ae2e80bf50c75455f6f2ae",
+  "direct_source": "cde35aa71d31dc9fee1538a7573416e25b0919606954ce934d24ed00d5eebc2a",
+  "records": {
+    "targeted.csv": "1aa5537fe6e98152cf4413627204c40ae721039bdf73ab0b758d44ecd084f395",
+    "capped_review.csv": "fd228c3a8615ff9f8d473fd39934e267f9a4e788e93e56204f846f7a29122c68"
+  }
+}

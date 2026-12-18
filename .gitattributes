@@ -1,0 +1,6 @@
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+# Retain archived byte-level checksums across platforms.
+data/*.csv -text
+data/*.json -text

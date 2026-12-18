@@ -1,0 +1,19 @@
+rank,condition,grade,reason
+721,ce,unresolved,The page is dense with product descriptions. The ending has no clear periodic pattern. The cap does not establish an unsupported loop.
+721,eos575,excess,The grid contains product names and paragraphs. The terminal column of hundreds of isolated P tokens has no visual counterpart.
+183,eos575,excess,A dark photograph shows varied handwriting. A transcript consisting of hundreds of copies of A. cannot be supported by those lines.
+392,ce,excess,The newspaper contains distinct columns of prose. The same phrase ending in a hyphenated word is cycled dozens of times in the output.
+474,ce,excess,The newsletter has finite columns and two headings. Their genuine text cannot account for the long cycle of identical multiword fragments.
+178,eos575,excess,A backdrop repeats a gym logo. The genuine logos do not support the subsequent hundreds of separate single-letter lines.
+841,ce,excess,A race car and a sign show numbers and names. They contain no visually supported sequence of hundreds of zeros.
+880,eos475,excess,The backdrop repeats Seafair logos. Hundreds of isolated Se lines extend far beyond those marks.
+880,eos575,excess,The backdrop repeats Seafair logos. Hundreds of isolated Se lines extend far beyond those marks.
+605,ce,excess,"The price list contains short dotted leaders. The output ends with 939 copies of the same punctuation token, far beyond the few printed rows."
+605,cont,excess,"The price list contains short dotted leaders. The output ends with 939 copies of the same punctuation token, far beyond the few printed rows."
+605,eos475,excess,"The price list contains short dotted leaders. The output ends with 939 copies of the same punctuation token, far beyond the few printed rows."
+605,eos575,excess,"The price list contains short dotted leaders. The output ends with 939 copies of the same punctuation token, far beyond the few printed rows."
+605,rp475,excess,"The price list contains short dotted leaders. The output ends with 939 copies of the same punctuation token, far beyond the few printed rows."
+605,rp575,excess,"The price list contains short dotted leaders. The output ends with 939 copies of the same punctuation token, far beyond the few printed rows."
+397,ce,excess,The map has diverse geographic labels. No region can account for roughly two hundred identical lines of Mediterranean.
+72,ce,excess,The shop name is genuinely repeated on the facade but not printed over one hundred times in succession.
+135,ce,unresolved,Labels in the narrow tree diagram have highly similar identifiers. The resolution does not permit verifying their multiplicity or suffixes.

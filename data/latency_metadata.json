@@ -1,0 +1,14 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA A40",
+    "cuda": "12.4",
+    "pytorch": "2.6.0+cu124",
+    "transformers": "5.25.0",
+    "python": "3.12.12",
+    "driver": "555.42.02"
+  },
+  "protocol": "Single direct generate per request. CUDA synchronized wall time from cached JPEG bytes through decoded text. Model-only from device-resident input through generation, including processors. Warm-up for each setting. Exclude loading, file I/O and checks. Rotated order within randomized blocks of eight images. Only round 0 in full-panel summaries.",
+  "n_warmup": 16,
+  "contract": "c6245020fb5f6e2a2bb80e3b4d2e20c1067b3024bb74fd90689de8bdc609bfad",
+  "sha256": "e51d1565e9a79dc641ff434b5fad01b183de9ecfbdc0c160de6e0515de497c87"
+}

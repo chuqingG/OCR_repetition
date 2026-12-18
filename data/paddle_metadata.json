@@ -1,0 +1,24 @@
+{
+  "grid": "9e1e44f667115638f160ee47885417da100aacc80a086131c63d72323766693d",
+  "panel": "dbe7c55c66513c18ccd4ca91763abc0c5a2894511a95d8879fdcd93ce36f7ef1",
+  "counts": "44f3e6e733d00106d9f46e7fee6c78ce5e95a4055e175a6f07fcae6721feb54c",
+  "raw": {
+    "contract": "a865d431c6a0e2f0689121fefd21be116902bff921753092958f645d5d85deba",
+    "n": 128,
+    "predictions": "836fde7d1573327c6af18c331da587f543da89e958b36bde7618780ed7d8bb20"
+  },
+  "direct_checks": {
+    "eos475": 4,
+    "rp": 4,
+    "base": 4,
+    "rp475": 4
+  },
+  "model": "PaddlePaddle/PaddleOCR-VL-1.5",
+  "revision": "c58f4eb0888f3eef2be7a5e9b093476b27f4af51",
+  "runner": "1efddfa6306fe558cf0f388c8b67a1e80783426712d88130ad94d5cb9763e4c6",
+  "collector": "ff4e8b10bdc5bc861fa0ee8fde068f29d14a0af891ef105aa1aa6174d4a74358",
+  "annotations": "0d04c1c9f5ba99e90be5b0df9ab34f6237b3fbc55443f263133d5c49b6435918",
+  "torch": "2.6.0+cu124",
+  "transformers": "5.25.0",
+  "suffix_rule": "Exploratory screen for an exact trailing run of at least 128 content tokens, made of at least 8 copies of a block of 1 to 16 native tokens. Excludes EOS."
+}

@@ -1,0 +1,67 @@
+{
+  "contract": "7bab11ab2efd54ecf490820661ce85ac1a78b1e4495c5329a0ec9bf15a70f28d",
+  "records": {
+    "hiertext_test.csv": "7c17ff964cfd854199d7e9d32e604cacc97e892dd576dc4c5e14b6889bff0d57",
+    "hiertext_singleton.csv": "9f440eda165285b3c918cb26abc766bb87f313351c7c2e8ef0e81f2653d21f5f"
+  },
+  "batch_check": "bc7f8df8a16d261bd10a8f0fed55c7bfd77ef0e08666b936cf064efe291dc41a",
+  "audit": {
+    "compared": {
+      "HierText-train": 8281,
+      "HierText-validation": 1724,
+      "textocr-v01-train": 21771,
+      "cocotext-v2-train": 512,
+      "TextOCR-DEV": 1024
+    },
+    "exact_id": 0,
+    "exact_pixels": 0,
+    "dual_hash_threshold": 6,
+    "near_candidates": [],
+    "TextOCR_train_source_count": 21778,
+    "TextOCR_val_source_count": 3124
+  },
+  "model": "zai-org/GLM-OCR",
+  "revision": "2e85a62840ccac27daa451df36c736c4636b8628",
+  "settings": {
+    "ce": [
+      "ce",
+      0.0,
+      1.0
+    ],
+    "ul": [
+      "ul",
+      0.0,
+      1.0
+    ],
+    "eos475": [
+      "ul",
+      4.75,
+      1.0
+    ],
+    "eos575": [
+      "ul",
+      5.75,
+      1.0
+    ],
+    "rp": [
+      "ul",
+      0.0,
+      1.1
+    ],
+    "rp475": [
+      "ul",
+      4.75,
+      1.1
+    ],
+    "rp575": [
+      "ul",
+      5.75,
+      1.1
+    ],
+    "cont": [
+      "cont",
+      0.0,
+      1.0
+    ]
+  }
+}
